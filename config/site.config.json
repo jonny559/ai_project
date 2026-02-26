@@ -1,0 +1,35 @@
+{
+    "company": "TheGetNow",
+    "tagline": "Execute Growth. Now.",
+    "website": "https://thegetnow.com",
+    "email": "hello@thegetnow.com",
+    "phone": "+1-800-GETNOW",
+    "whatsapp": "+18004386669",
+    "logo": "/logo.svg",
+    "favicon": "/favicon.ico",
+    "primaryColor": "#FF6A00",
+    "black": "#0A0A0A",
+    "white": "#FFFFFF",
+    "social": {
+        "twitter": "https://twitter.com/thegetnow",
+        "linkedin": "https://linkedin.com/company/thegetnow",
+        "instagram": "https://instagram.com/thegetnow",
+        "facebook": "https://facebook.com/thegetnow",
+        "youtube": "https://youtube.com/@thegetnow"
+    },
+    "address": {
+        "street": "123 Growth Avenue",
+        "city": "San Francisco",
+        "state": "CA",
+        "zip": "94105",
+        "country": "United States"
+    },
+    "seo": {
+        "defaultTitle": "TheGetNow – Execute Growth. Now.",
+        "titleTemplate": "%s | TheGetNow",
+        "defaultDescription": "TheGetNow is an AI-powered digital growth engine offering SEO, AI Development, Web Design, Performance Marketing, and more. Execute growth at scale.",
+        "openGraphImage": "/og-image.jpg",
+        "twitterHandle": "@thegetnow"
+    },
+    "oneSignalAppId": "YOUR_ONESIGNAL_APP_ID"
+}

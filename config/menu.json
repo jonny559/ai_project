@@ -1,0 +1,404 @@
+{
+    "nav": [
+        {
+            "label": "Home",
+            "href": "/"
+        },
+        {
+            "label": "Services",
+            "href": "/services",
+            "hasMegaMenu": true
+        },
+        {
+            "label": "Blog",
+            "href": "/blog"
+        },
+        {
+            "label": "Contact",
+            "href": "/contact"
+        }
+    ],
+    "megaMenu": {
+        "columns": [
+            {
+                "title": "Digital Advertisement",
+                "icon": "MdAdsClick",
+                "color": "#FF6A00",
+                "items": [
+                    {
+                        "label": "Pay Per Call",
+                        "slug": "pay-per-call",
+                        "description": "High-intent call campaigns",
+                        "icon": "MdPhone"
+                    },
+                    {
+                        "label": "Pay Per Leads",
+                        "slug": "pay-per-leads",
+                        "description": "Quality lead generation at scale",
+                        "icon": "MdLeaderboard"
+                    },
+                    {
+                        "label": "Pay Per Click",
+                        "slug": "pay-per-click",
+                        "description": "Targeted PPC campaigns",
+                        "icon": "MdAdsClick"
+                    },
+                    {
+                        "label": "Drop Shipping",
+                        "slug": "drop-shipping",
+                        "description": "Full dropshipping setup & growth",
+                        "icon": "MdLocalShipping"
+                    },
+                    {
+                        "label": "Branding",
+                        "slug": "branding",
+                        "description": "Build a brand that commands attention",
+                        "icon": "MdBrandingWatermark"
+                    },
+                    {
+                        "label": "Product Shoot",
+                        "slug": "product-shoot",
+                        "description": "Studios-quality product photography",
+                        "icon": "MdCameraAlt"
+                    },
+                    {
+                        "label": "Performance Marketing",
+                        "slug": "performance-marketing",
+                        "description": "ROI-driven ad campaigns",
+                        "icon": "MdTrendingUp"
+                    },
+                    {
+                        "label": "Influencer Marketing",
+                        "slug": "influencer-marketing",
+                        "description": "Authentic influencer partnerships",
+                        "icon": "MdPeople"
+                    }
+                ]
+            },
+            {
+                "title": "Web & Ecommerce",
+                "icon": "MdWeb",
+                "color": "#FF9F00",
+                "items": [
+                    {
+                        "label": "Website Development",
+                        "slug": "website-development",
+                        "description": "Custom scalable websites",
+                        "icon": "MdCode"
+                    },
+                    {
+                        "label": "Website Re-designing",
+                        "slug": "website-redesigning",
+                        "description": "Modern redesign that converts",
+                        "icon": "MdDesignServices"
+                    },
+                    {
+                        "label": "WooCommerce Dev",
+                        "slug": "woocommerce-development",
+                        "description": "Powerful WooCommerce stores",
+                        "icon": "MdShoppingCart"
+                    },
+                    {
+                        "label": "Shopify Development",
+                        "slug": "shopify-website-development",
+                        "description": "High-converting Shopify stores",
+                        "icon": "MdStorefront"
+                    },
+                    {
+                        "label": "Best Ecommerce",
+                        "slug": "best-ecommerce",
+                        "description": "End-to-end ecommerce solutions",
+                        "icon": "MdStore"
+                    },
+                    {
+                        "label": "Application Development",
+                        "slug": "application-development",
+                        "description": "iOS, Android & web apps",
+                        "icon": "MdPhoneIphone"
+                    },
+                    {
+                        "label": "Joomla Development",
+                        "slug": "joomla-web-development",
+                        "description": "Expert Joomla CMS solutions",
+                        "icon": "MdExtension"
+                    },
+                    {
+                        "label": "Magento Development",
+                        "slug": "magento-website-development",
+                        "description": "Enterprise Magento stores",
+                        "icon": "MdDiamond"
+                    },
+                    {
+                        "label": "ORM",
+                        "slug": "online-reputation-management",
+                        "description": "Protect & grow your online brand",
+                        "icon": "MdStar"
+                    },
+                    {
+                        "label": "Payment Gateway",
+                        "slug": "payment-gateway",
+                        "description": "Seamless payment integrations",
+                        "icon": "MdPayment"
+                    }
+                ]
+            },
+            {
+                "title": "AI Development",
+                "icon": "MdSmartToy",
+                "color": "#7B61FF",
+                "featured": true,
+                "items": [
+                    {
+                        "label": "AI Development Services",
+                        "slug": "ai-development-services",
+                        "description": "End-to-end AI solutions",
+                        "icon": "MdSmartToy"
+                    },
+                    {
+                        "label": "ChatGPT Development",
+                        "slug": "chatgpt-development-services",
+                        "description": "Custom GPT integrations",
+                        "icon": "MdChat"
+                    },
+                    {
+                        "label": "ChatGPT Integration",
+                        "slug": "chatgpt-integration-services",
+                        "description": "Add AI to any platform",
+                        "icon": "MdIntegrationInstructions"
+                    },
+                    {
+                        "label": "LLM from Scratch",
+                        "slug": "llm-development-from-scratch",
+                        "description": "Build proprietary LLMs",
+                        "icon": "MdMemory"
+                    },
+                    {
+                        "label": "LLM Frameworks",
+                        "slug": "llm-development-frameworks",
+                        "description": "LangChain, LlamaIndex & more",
+                        "icon": "MdAccountTree"
+                    },
+                    {
+                        "label": "LLM Dev Tools",
+                        "slug": "top-llm-development-tools",
+                        "description": "Best tools for LLM engineering",
+                        "icon": "MdBuild"
+                    },
+                    {
+                        "label": "LLM Ultimate Guide",
+                        "slug": "ultimate-guide-to-large-language-models",
+                        "description": "Master LLMs from ground up",
+                        "icon": "MdMenuBook"
+                    },
+                    {
+                        "label": "AI in Influencer Marketing",
+                        "slug": "role-of-ai-in-influencer-marketing",
+                        "description": "AI-powered influencer analytics",
+                        "icon": "MdInsights"
+                    },
+                    {
+                        "label": "LLM Apps with LangChain",
+                        "slug": "llm-powered-applications-langchain",
+                        "description": "Build production LLM apps",
+                        "icon": "MdLink"
+                    },
+                    {
+                        "label": "AI P2P Payment Platform",
+                        "slug": "ai-powered-p2p-payment-platform",
+                        "description": "Next-gen fintech with AI",
+                        "icon": "MdAccountBalanceWallet"
+                    }
+                ]
+            },
+            {
+                "title": "SEO Services",
+                "icon": "MdSearch",
+                "color": "#00D4AA",
+                "items": [
+                    {
+                        "label": "Affordable SEO",
+                        "slug": "affordable-seo",
+                        "description": "High ROI SEO for any budget",
+                        "icon": "MdAttachMoney"
+                    },
+                    {
+                        "label": "Aviation SEO",
+                        "slug": "aviation-seo",
+                        "description": "Dominate aviation search results",
+                        "icon": "MdFlight"
+                    },
+                    {
+                        "label": "Agriculture SEO",
+                        "slug": "agriculture-industry-seo",
+                        "description": "Grow your agricultural brand",
+                        "icon": "MdGrass"
+                    },
+                    {
+                        "label": "Content Marketing",
+                        "slug": "content-marketing",
+                        "description": "Content that ranks & converts",
+                        "icon": "MdArticle"
+                    },
+                    {
+                        "label": "Entertainment SEO",
+                        "slug": "entertainment-industry-seo",
+                        "description": "Spotlight your entertainment brand",
+                        "icon": "MdTheaters"
+                    },
+                    {
+                        "label": "Amazon Ads",
+                        "slug": "amazon-ads-service",
+                        "description": "Dominate Amazon search",
+                        "icon": "MdShoppingBag"
+                    },
+                    {
+                        "label": "Free Traffic Generation",
+                        "slug": "free-traffic-generation",
+                        "description": "Organic growth strategies",
+                        "icon": "MdTraffic"
+                    },
+                    {
+                        "label": "Search Engine Optimization",
+                        "slug": "search-engine-optimization",
+                        "description": "Full-service SEO solutions",
+                        "icon": "MdSearch"
+                    },
+                    {
+                        "label": "Plumbing SEO",
+                        "slug": "plumbing-seo",
+                        "description": "Local SEO for plumbers",
+                        "icon": "MdPlumbing"
+                    },
+                    {
+                        "label": "Veterinary SEO",
+                        "slug": "veterinary-seo",
+                        "description": "Grow your vet practice online",
+                        "icon": "MdPets"
+                    },
+                    {
+                        "label": "SEO for Salons",
+                        "slug": "seo-for-salons",
+                        "description": "More bookings from local search",
+                        "icon": "MdContentCut"
+                    },
+                    {
+                        "label": "SEO for Contractors",
+                        "slug": "seo-for-contractors",
+                        "description": "Win more contractor leads",
+                        "icon": "MdConstruction"
+                    },
+                    {
+                        "label": "HVAC SEO",
+                        "slug": "hvac-seo",
+                        "description": "Dominate local HVAC search",
+                        "icon": "MdAir"
+                    },
+                    {
+                        "label": "Daycare SEO",
+                        "slug": "daycare-seo",
+                        "description": "Fill your daycare enrollment",
+                        "icon": "MdChildCare"
+                    },
+                    {
+                        "label": "Lawyer SEO",
+                        "slug": "lawyer-seo",
+                        "description": "Attract high-value legal clients",
+                        "icon": "MdGavel"
+                    }
+                ]
+            }
+        ]
+    },
+    "footer": {
+        "columns": [
+            {
+                "title": "Digital Services",
+                "links": [
+                    {
+                        "label": "Pay Per Call",
+                        "href": "/services/pay-per-call"
+                    },
+                    {
+                        "label": "Performance Marketing",
+                        "href": "/services/performance-marketing"
+                    },
+                    {
+                        "label": "Influencer Marketing",
+                        "href": "/services/influencer-marketing"
+                    },
+                    {
+                        "label": "Branding",
+                        "href": "/services/branding"
+                    }
+                ]
+            },
+            {
+                "title": "Web Solutions",
+                "links": [
+                    {
+                        "label": "Website Development",
+                        "href": "/services/website-development"
+                    },
+                    {
+                        "label": "Shopify Development",
+                        "href": "/services/shopify-website-development"
+                    },
+                    {
+                        "label": "Application Development",
+                        "href": "/services/application-development"
+                    },
+                    {
+                        "label": "Payment Gateway",
+                        "href": "/services/payment-gateway"
+                    }
+                ]
+            },
+            {
+                "title": "AI & SEO",
+                "links": [
+                    {
+                        "label": "AI Development",
+                        "href": "/services/ai-development-services"
+                    },
+                    {
+                        "label": "ChatGPT Integration",
+                        "href": "/services/chatgpt-integration-services"
+                    },
+                    {
+                        "label": "Search Engine Optimization",
+                        "href": "/services/search-engine-optimization"
+                    },
+                    {
+                        "label": "Content Marketing",
+                        "href": "/services/content-marketing"
+                    }
+                ]
+            },
+            {
+                "title": "Company",
+                "links": [
+                    {
+                        "label": "About Us",
+                        "href": "/about"
+                    },
+                    {
+                        "label": "Blog",
+                        "href": "/blog"
+                    },
+                    {
+                        "label": "Contact",
+                        "href": "/contact"
+                    },
+                    {
+                        "label": "Privacy Policy",
+                        "href": "/legal/privacy-policy"
+                    },
+                    {
+                        "label": "Terms of Service",
+                        "href": "/legal/terms-of-service"
+                    }
+                ]
+            }
+        ]
+    }
+}
