@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation'
 import { DynamicRenderer } from '@/components/DynamicRenderer'
 import { getOrGeneratePage } from '@/lib/page-generator'
-import { getAllServiceSlugs } from '@/lib/page-generator'
+import { getAllServiceSlugs } from '@/lib/menu-utils'
 import { generateMetadata as genMeta, generateServiceSchema, generateBreadcrumbSchema } from '@/lib/seo'
 import type { Metadata } from 'next'
 import Script from 'next/script'

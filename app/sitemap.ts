@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next'
-import { supabaseAdmin } from '@/lib/supabase'
+import { supabaseAdmin } from '@/lib/supabase-server'
 import siteConfig from '@/config/site.config.json'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

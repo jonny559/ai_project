@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation'
-import { createServerSupabaseClient } from '@/lib/supabase'
+import { createServerSupabaseClient } from '@/lib/supabase-server'
 import { generateMetadata as genMeta } from '@/lib/seo'
 import type { Metadata } from 'next'
 import { MdCalendarToday, MdPerson } from 'react-icons/md'

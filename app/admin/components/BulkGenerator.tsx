@@ -3,7 +3,7 @@
 import { useState, useCallback } from 'react'
 import { motion } from 'framer-motion'
 import { MdAutoAwesome, MdCheckCircle, MdError, MdRefresh, MdClose } from 'react-icons/md'
-import { getAllServiceSlugs } from '@/lib/page-generator'
+import { getAllServiceSlugs } from '@/lib/menu-utils'
 
 interface GenerateResult {
     success: number
@@ -162,10 +162,10 @@ export function BulkGenerator() {
                                 </div>
                                 {progressItem && (
                                     <span className={`text-xs px-2 py-0.5 rounded-full ${progressItem.status === 'done' ? 'bg-green-500/20 text-green-400' :
-                                            progressItem.status === 'error' ? 'bg-red-500/20 text-red-400' :
-                                                progressItem.status === 'skipped' ? 'bg-yellow-500/20 text-yellow-400' :
-                                                    progressItem.status === 'generating' ? 'bg-blue-500/20 text-blue-400' :
-                                                        'bg-white/5 text-white/30'
+                                        progressItem.status === 'error' ? 'bg-red-500/20 text-red-400' :
+                                            progressItem.status === 'skipped' ? 'bg-yellow-500/20 text-yellow-400' :
+                                                progressItem.status === 'generating' ? 'bg-blue-500/20 text-blue-400' :
+                                                    'bg-white/5 text-white/30'
                                         }`}>
                                         {progressItem.status}
                                     </span>
